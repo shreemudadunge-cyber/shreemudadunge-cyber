@@ -1,4 +1,4 @@
-# Vardhan Mudadunge
+# Shrivardhan Mudadunge
 
 **BCA Student · Aspiring Full-Stack Developer**  
 Kolhapur, Maharashtra, India
