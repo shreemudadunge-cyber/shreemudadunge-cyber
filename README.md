@@ -24,6 +24,7 @@ Building modern web applications and exploring full-stack development with clean
 **Frontend**  
 `React` · `Next.js` · `Vite` · `Tailwind CSS` · `Recharts`
 
+
 **Backend & Databases**  
 `FastAPI` · `Django REST Framework` · `Node.js` · `Express` · `Prisma` · `SQLAlchemy` · `Alembic` · `PostgreSQL` · `SQLite`
 
@@ -31,7 +32,58 @@ Building modern web applications and exploring full-stack development with clean
 `Git` · `GitHub` · `Docker` · `Linux` · `FFmpeg`
 
 ---
+💻 Technologies & Tools
 
+🖥️ Linux & Terminal
+
+- Termux
+- Linux Command Line (CLI)
+- Bash / Shell Basics
+- APT / PKG Package Management
+- Linux Environment Setup
+
+🐍 Programming Languages
+
+- Python
+- JavaScript
+- TypeScript
+- HTML5
+- CSS3
+- Java (Learning)
+
+⚙️ Frameworks & Backend
+
+- React.js
+- Next.js
+- Django
+- FastAPI
+- Tailwind CSS
+
+🛠️ Developer Tools
+
+- Git & GitHub
+- Google Antigravity
+- Antigravity CLI
+- Acode
+- VS Code Server
+- Blender
+- MCP Integration
+
+📦 Development Environment
+
+- Python (pip)
+- uv Package Manager
+- Linux / Android ARM64
+- Localhost & Server Setup
+- Virtual Environments
+
+🤖 AI-Assisted Development
+
+- Google AI Studio
+- AI-Powered Coding
+- Prompt Engineering
+- AI-Assisted Project Development
+ ----
 ## Featured Projects
 
 | Repository | Overview | Stack |
