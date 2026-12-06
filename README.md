@@ -1,4 +1,4 @@
-# Shrivardhan Mudadunge
+# Vardhan Mudadunge
 
 **BCA Student · Aspiring Full-Stack Developer**  
 Kolhapur, Maharashtra, India
@@ -24,7 +24,6 @@ Building modern web applications and exploring full-stack development with clean
 **Frontend**  
 `React` · `Next.js` · `Vite` · `Tailwind CSS` · `Recharts`
 
-
 **Backend & Databases**  
 `FastAPI` · `Django REST Framework` · `Node.js` · `Express` · `Prisma` · `SQLAlchemy` · `Alembic` · `PostgreSQL` · `SQLite`
 
@@ -32,58 +31,7 @@ Building modern web applications and exploring full-stack development with clean
 `Git` · `GitHub` · `Docker` · `Linux` · `FFmpeg`
 
 ---
-💻 Technologies & Tools
 
-🖥️ Linux & Terminal
-
-- Termux
-- Linux Command Line (CLI)
-- Bash / Shell Basics
-- APT / PKG Package Management
-- Linux Environment Setup
-
-🐍 Programming Languages
-
-- Python
-- JavaScript
-- TypeScript
-- HTML5
-- CSS3
-- Java (Learning)
-
-⚙️ Frameworks & Backend
-
-- React.js
-- Next.js
-- Django
-- FastAPI
-- Tailwind CSS
-
-🛠️ Developer Tools
-
-- Git & GitHub
-- Google Antigravity
-- Antigravity CLI
-- Acode
-- VS Code Server
-- Blender
-- MCP Integration
-
-📦 Development Environment
-
-- Python (pip)
-- uv Package Manager
-- Linux / Android ARM64
-- Localhost & Server Setup
-- Virtual Environments
-
-🤖 AI-Assisted Development
-
-- Google AI Studio
-- AI-Powered Coding
-- Prompt Engineering
-- AI-Assisted Project Development
- ----
 ## Featured Projects
 
 | Repository | Overview | Stack |
@@ -96,18 +44,15 @@ Building modern web applications and exploring full-stack development with clean
 
 ---
 
-## GitHub Statistics
+## GitHub Activity Summary
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=shreemudadunge-cyber&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Vardhan Mudadunge GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreemudadunge-cyber&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" height="165" />
-</p>
+| Metric | Value |
+|---|---|
+| **Public Repositories** | `6` |
+| **Total Contributions (Past Year)** | `33` (`22` commits) |
+| **Primary Stack Focus** | `TypeScript` · `JavaScript` · `Python` |
 
-## Contribution Graph
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreemudadunge-cyber&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
-</p>
+*(Full interactive contribution calendar and repository breakdown are displayed below on the profile overview.)*
 
 ---
 
